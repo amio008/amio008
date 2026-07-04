@@ -1,92 +1,128 @@
-<p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&pause=1200&color=00C8FF&width=700&lines=Hi+there+%F0%9F%91%8B;I'm+Amio;Cybersecurity+Enthusiast+;Security+Engineering+%7C+Machine+Learning" alt="Typing SVG" />
-</p>
+<div align="center">
 
-## Focus Areas
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&pause=1200&color=00C8FF&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Amio+%F0%9F%91%8B;Cybersecurity+Enthusiast+%F0%9F%94%92;Security+Engineering+%7C+Machine+Learning;Always+learning.+Always+building." alt="Typing SVG" />
 
-• Cybersecurity & Security Operations
-• Networking & Linux Administration
-• Threat Detection & Incident Response
-• Machine Learning & AI Applications
-• Security Research & Automation
+<br/>
 
-## Tech Stack
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amio-malakar-ankon-3a1957407)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amio008)
 
-**Languages:**
-Python • C • C++ • Java • SQL • Bash
+</div>
 
-**Cybersecurity:**
-Linux • Wireshark • Nmap • VirtualBox • Git
+<br/>
 
-**AI & Data:**
-Machine Learning • Data Analysis • Pattern Recognition
+## 👤 About Me
 
-## Currently Learning
+I'm a cybersecurity enthusiast focused on **security operations, threat detection, and applied machine learning**. I like building labs that mirror real-world SOC and offensive/defensive workflows, and I'm always looking for ways to blend security research with data-driven automation.
 
-• SOC Operations
-• Threat Hunting
-• Cloud Security
-• Detection Engineering
-• Advanced Networking
+- 🔭 Currently building a **SOC home lab** for log analysis & incident investigation
+- 🌱 Currently learning **Threat Hunting, Cloud Security & Detection Engineering**
+- 🤝 Open to collaborating on **security research** and **ML-driven security tooling**
+- 💬 Ask me about **networking, Linux, threat detection, or security automation**
+- ⚡ Fun fact: I'd rather read a packet capture than a novel
 
-## Featured Projects
+<br/>
 
-### SOC Home Lab *(In Progress)*
+## 🎯 Focus Areas
 
-* Ubuntu & VirtualBox-based security lab
-* Log analysis and incident investigation
-* Security monitoring and detection workflows
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Vulnerability Assessment Lab *(Planned)*
+**Security**
+- Cybersecurity & Security Operations
+- Threat Detection & Incident Response
+- Security Research & Automation
 
-* Network reconnaissance with Nmap
-* Service enumeration and analysis
-* Security assessment reporting
+</td>
+<td width="50%" valign="top">
 
-## Project Interests
+**Infrastructure & Data**
+- Networking & Linux Administration
+- Machine Learning & AI Applications
+- Data Analysis & Pattern Recognition
 
-• Security-focused projects and labs
-• Machine Learning applications
-• Research-oriented AI systems
-• Automation and scripting tools
+</td>
+</tr>
+</table>
 
-## Connect
+<br/>
 
-GitHub: github.com/amio008
+## 🛠️ Tech Stack
 
-LinkedIn: linkedin.com/in/amio-malakar-ankon-3a1957407
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+**Cybersecurity**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-00457C?style=flat-square&logo=nmap&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**AI & Data**
+
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Pandas](https://img.shields.io/badge/Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white)
+![Pattern Recognition](https://img.shields.io/badge/Pattern%20Recognition-4B8BBE?style=flat-square)
+
+<br/>
+
+## 📚 Currently Learning
+
+`SOC Operations` · `Threat Hunting` · `Cloud Security` · `Detection Engineering` · `Advanced Networking`
+
+<br/>
+
+## 🚀 Featured Projects
+
+### 🔐 SOC Home Lab
+*In Progress*
+
+Ubuntu & VirtualBox-based security lab focused on:
+- Log analysis and incident investigation
+- Security monitoring and detection workflows
+- Hands-on SOC analyst tooling and practice scenarios
+
+### 🎯 Vulnerability Assessment Lab
+*Planned*
+
+A structured lab for network security assessments:
+- Network reconnaissance with Nmap
+- Service enumeration and analysis
+- Security assessment reporting
+
+> 💡 Interested in security-focused labs, ML applications, research-oriented AI systems, or automation/scripting tools — that's where you'll find me.
+
+<br/>
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=amio008&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165"/>
+<img src="https://streak-stats.demolab.com?user=amio008&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amio008&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+
+</div>
+
+<br/>
+
+## 📫 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amio-malakar-ankon-3a1957407)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amio008)
 
 *Always learning. Always building.*
 
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amio008\&show_icons=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=amio008)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amio008\&layout=compact)
-
-## Technologies
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square\&logo=wireshark\&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-00457C?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square)
-
-
-<!--
-**amio008/amio008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
