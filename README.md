@@ -4,6 +4,7 @@
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-00C8FF?style=for-the-badge&logo=vercel&logoColor=white)](https://amio-spark-forge.lovable.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amio-malakar-ankon-3a1957407)
 
 </div>
@@ -119,8 +120,8 @@ A structured lab for network security assessments:
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-00C8FF?style=for-the-badge&logo=vercel&logoColor=white)](https://amio-spark-forge.lovable.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amio-malakar-ankon-3a1957407)
-
 
 *Always learning. Always building.*
 
