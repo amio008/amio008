@@ -15,11 +15,10 @@
 
 I'm a cybersecurity enthusiast focused on **security operations, threat detection, and applied machine learning**. I like building labs that mirror real-world SOC and offensive/defensive workflows, and I'm always looking for ways to blend security research with data-driven automation.
 
-- 🔭 Currently building a **SOC home lab** for log analysis & incident investigation
 - 🌱 Currently learning **Threat Hunting, Cloud Security & Detection Engineering**
 - 🤝 Open to collaborating on **security research** and **ML-driven security tooling**
 - 💬 Ask me about **networking, Linux, threat detection, or security automation**
-- ⚡ Fun fact: I'd rather read a packet capture than a novel
+
 
 <br/>
 
