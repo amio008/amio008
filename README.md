@@ -1,17 +1,16 @@
 # Amio Malakar Ankon
 
-Graduate CS student moving into cybersecurity, with a background in backend web development and machine learning. Incoming MSc Cybersecurity student in Ireland, looking for cybersecurity internship and placement opportunities (SOC, security engineering, application security).
+Graduate CS student moving into cybersecurity, with a background in backend web development and machine learning. Looking for cybersecurity internship and placement opportunities (SOC, security engineering, application security).
 
-[Portfolio](https://amio-spark-forge.lovable.app/) · [LinkedIn](https://linkedin.com/in/amio-malakar-ankon-3a1957407)
+[Portfolio](https://amio-spark-forge.lovable.app/) · [LinkedIn](https://linkedin.com/in/amio-malakar-ankon-3a1957407) · [Email](mailto:amioankon02@gmail.com)
 
-## What I'm working on
+## Cybersecurity
 
-- Structured networking, Linux and security notes with hands-on labs: [cybersecurity-journey](https://github.com/amio008/Cybersecurity-Journey)
-- Google Cybersecurity Professional Certificate (in progress)
-- Daily practice on TryHackMe, and web security labs on PortSwigger Web Security Academy
-- Three portfolio projects, built one at a time (below)
+- Networking, Linux and security notes with hands-on labs (Wireshark, Cisco Packet Tracer): [Cybersecurity-Journey](https://github.com/amio008/Cybersecurity-Journey)
+- TryHackMe and PortSwigger Web Security Academy
+- Next projects: a Python log analyzer for detecting brute-force and scanning activity, and a machine-learning network intrusion detector
 
-## Certifications
+### Certifications
 
 - Cisco Networking Academy: Introduction to Cybersecurity
 - Fortinet: Network Security Associate (NSE 2)
@@ -23,16 +22,6 @@ Graduate CS student moving into cybersecurity, with a background in backend web 
 - **[Static vs. Dynamic Load Balancing: Monte Carlo](https://github.com/amio008/static-vs-dynamic-load-balancing-monte-carlo)**: sequential, static-parallel and dynamic-parallel implementations in Python multiprocessing, compared on execution time, speedup, efficiency and accuracy.
 - **[Chronic Kidney Disease Prediction](https://github.com/amio008/Chronic-kidney-disease-prediction-with-ML)**: classification pipeline (preprocessing, imputation, KNN, Naive Bayes, logistic regression) with scikit-learn.
 
-## Cybersecurity projects
-
-| Project | Summary | Status |
-|---|---|---|
-| Log analyzer and detector | Python tool that flags brute-force and scanning activity in logs, mapped to MITRE ATT&CK | Planned |
-| Network anomaly detector | ML-based intrusion detection on CICIDS2017 / NSL-KDD, building on my ML work above | Planned |
-| Vulnerable vs. hardened web app | Flask app with OWASP Top 10 flaws, exploited with Burp Suite, then fixed | Planned |
-
-I will link each project here once it has a README with results.
-
 ## Skills
 
 - **Programming:** Python, SQL, Bash (learning)
@@ -41,4 +30,4 @@ I will link each project here once it has a README with results.
 
 ## Contact
 
-LinkedIn is the best way to reach me.
+amioankon02@gmail.com · [LinkedIn](https://linkedin.com/in/amio-malakar-ankon-3a1957407)
