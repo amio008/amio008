@@ -12,9 +12,9 @@ Graduate CS student moving into cybersecurity, with a background in backend web 
 
 ### Certifications
 
-- Cisco Networking Academy: Introduction to Cybersecurity
-- Fortinet: Network Security Associate (NSE 2)
-- Google Cybersecurity Professional Certificate: Foundations of Cybersecurity completed, remaining courses in progress
+- [Cisco Networking Academy: Introduction to Cybersecurity](https://www.credly.com/badges/ba00a73f-4ce6-4ef6-9b93-cc33cf4c1c5c/public_url)
+- [Fortinet: Network Security Associate (NSE 2)](https://www.credly.com/badges/c7e4fc15-ad66-4071-9ac8-92da8f6404c5/public_url)
+- [Google Cybersecurity Professional Certificate: Foundations of Cybersecurity](https://coursera.org/share/584f8d0c98e41880c2213cd284639f96) completed, remaining courses in progress
 
 ## Machine learning and systems projects
 
